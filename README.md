@@ -28,9 +28,10 @@ In der Oberfläche können folgende Einstellungen vorgenommen werden:
 - **Hexagon-Seitenlänge** in Millimetern
 - **Spalt** zwischen benachbarten Hexagon-Kanten
 - **Anzahl Spalten** und **Reihen**
-- Optional einen **Mittelpunkt** im globalen Zentrum einzeichnen
+- Optional einen **Mittelpunkt** einzeichnen (global oder im mittlersten Hexagon)
+- Eine **Vorschau** des generierten Musters anzeigen
 
-Klicke anschließend auf "DXF speichern" und wähle einen Speicherort aus.
+Nutze "Vorschau aktualisieren", um das Muster in der Anwendung zu sehen. Anschließend kann mit "DXF speichern" eine Datei erzeugt werden.
 
 ## Lizenz
 
